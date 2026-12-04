@@ -1,0 +1,3 @@
+interface:
+  display_name: "Lean Viewer"
+  short_description: "Turn checked Lean proofs into interactive reading guides"

@@ -1,0 +1,44 @@
+{
+  "title": "Doubling natural numbers",
+  "subtitle": "How the addition and zero laws determine a proof about doubling.",
+  "citation": "Natural numbers",
+  "module": "Example",
+  "modulePrefix": "Example",
+  "sourceBase": "Proofs",
+  "dictionary": "dictionary.json",
+  "maps": [
+    {
+      "id": "doubling",
+      "title": "Doubling",
+      "prose": "A natural number added to itself.",
+      "note": "Definition and zero law",
+      "nodes": [
+        "Example.twice",
+        "Example.twice_zero"
+      ]
+    },
+    {
+      "id": "addition",
+      "title": "Addition laws",
+      "prose": "The proof applies the addition and zero laws.",
+      "note": "Additivity and its application",
+      "nodes": [
+        "Example.twice_add",
+        "Example.twice_add_zero"
+      ]
+    }
+  ],
+  "sections": {
+    "Example.twice": [],
+    "Example.twice_zero": [
+      "Example.twice"
+    ],
+    "Example.twice_add": [
+      "Example.twice"
+    ],
+    "Example.twice_add_zero": [
+      "Example.twice_zero",
+      "Example.twice_add"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "declarations": {
+    "Example.twice": {
+      "title": "Doubling",
+      "prose": "A natural number added to itself.",
+      "reference": "Example.lean",
+      "tex": "2n=n+n"
+    },
+    "Example.twice_zero": {
+      "title": "Doubling zero",
+      "prose": "Doubling zero gives zero.",
+      "reference": "Example.lean"
+    },
+    "Example.twice_add": {
+      "title": "Doubling a sum",
+      "prose": "Doubling preserves addition.",
+      "reference": "Example.lean"
+    },
+    "Example.twice_add_zero": {
+      "title": "Adding zero before doubling",
+      "prose": "The proof applies the addition and zero laws.",
+      "reference": "Example.lean"
+    }
+  },
+  "parameters": []
+}
